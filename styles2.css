@@ -1,0 +1,63 @@
+body {
+    color: whitesmoke;
+    background: rgb(8 0 0);
+    margin: 0px;
+    font-family: "Lora", serif;
+    margin-bottom: 150px;
+}
+
+header {
+    border-bottom: solid 2px rgb(42, 122, 228);
+    padding: 20px;
+    font-size: 32px;
+    color: rgb(42, 122, 228);
+}
+
+.mamada {
+    background: rgb(22, 21, 21);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-mamada {
+    margin-right: 3%;
+
+}
+
+h1 {
+    font-size: 35px;
+}
+
+p {
+    font-size: 19px;
+}
+
+.horror {
+    display: flex;
+    overflow-x: auto;
+    gap: 15px;
+}
+
+.horror2 {
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 15px;
+    
+}
+.horror img  {
+   opacity: 0.2;
+   height: 250;
+}
+
+.horror img:hover  {
+opacity: 10.0 ;
+border: 1px solid rgb(255, 255, 255)
+
+}
+.horror2 h2{
+color: rgb(42, 122, 228);
+
+
+}
